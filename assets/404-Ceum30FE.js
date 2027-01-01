@@ -1,1 +1,0 @@
-import{a as e}from"./index-2Qo17dvb.js";var t=e;export{t as component};
